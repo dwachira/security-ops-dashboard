@@ -1,0 +1,58 @@
+alert_id,type,severity,source_ip,user,first_seen,last_seen,event_count,distinct_users,description
+A-0001,OFF_HOURS_LOGIN,LOW,10.10.6.22,kamau,2026-10-08 21:19:00,2026-10-08 21:19:00,1,1,"kamau signed in on web01 at 21:19, outside 06:00 to 20:00"
+A-0002,PASSWORD_SPRAY,MEDIUM,192.0.2.140,-,2026-10-09 18:09:00,2026-10-09 18:28:28,11,11,192.0.2.140 tried 11 different accounts inside 30 minutes
+A-0003,BRUTE_FORCE,MEDIUM,203.0.113.195,-,2026-10-09 23:08:00,2026-10-09 23:12:33,32,4,"32 failed logins from 203.0.113.195, with 32 inside 10 minutes"
+A-0004,OFF_HOURS_LOGIN,LOW,10.10.4.175,akinyi,2026-10-12 05:01:00,2026-10-12 05:01:00,1,1,"akinyi signed in on app01 at 05:01, outside 06:00 to 20:00"
+A-0005,BRUTE_FORCE,MEDIUM,198.51.100.32,-,2026-10-12 05:59:00,2026-10-12 06:00:52,15,2,"15 failed logins from 198.51.100.32, with 15 inside 10 minutes"
+A-0006,OFF_HOURS_LOGIN,LOW,10.10.6.106,kamau,2026-10-13 05:48:00,2026-10-13 05:48:00,1,1,"kamau signed in on jump01 at 05:48, outside 06:00 to 20:00"
+A-0007,BRUTE_FORCE,MEDIUM,198.51.100.136,-,2026-10-16 18:53:00,2026-10-16 18:55:24,17,2,"17 failed logins from 198.51.100.136, with 17 inside 10 minutes"
+A-0008,BRUTE_FORCE,MEDIUM,203.0.113.154,-,2026-10-19 22:26:00,2026-10-19 22:30:25,30,2,"30 failed logins from 203.0.113.154, with 30 inside 10 minutes"
+A-0009,PASSWORD_SPRAY,MEDIUM,203.0.113.28,-,2026-10-23 17:38:00,2026-10-23 17:55:51,11,11,203.0.113.28 tried 11 different accounts inside 30 minutes
+A-0010,BRUTE_FORCE,MEDIUM,192.0.2.177,-,2026-10-25 05:41:00,2026-10-25 05:49:44,53,4,"53 failed logins from 192.0.2.177, with 53 inside 10 minutes"
+A-0011,OFF_HOURS_LOGIN,LOW,10.10.4.100,akinyi,2026-10-25 22:37:00,2026-10-25 22:37:00,1,1,"akinyi signed in on app01 at 22:37, outside 06:00 to 20:00"
+A-0012,BRUTE_FORCE,MEDIUM,198.51.100.45,-,2026-10-28 01:32:00,2026-10-28 01:36:41,32,4,"32 failed logins from 198.51.100.45, with 32 inside 10 minutes"
+A-0013,SUCCESS_AFTER_FAILURES,HIGH,203.0.113.162,otieno,2026-10-29 23:41:00,2026-10-29 23:46:16,8,1,otieno signed in from 203.0.113.162 after 7 failed attempts. Confirm with the account owner.
+A-0014,OFF_HOURS_LOGIN,LOW,203.0.113.162,otieno,2026-10-29 23:46:16,2026-10-29 23:46:16,1,1,"otieno signed in on jump01 at 23:46:16, outside 06:00 to 20:00"
+A-0015,PASSWORD_SPRAY,MEDIUM,192.0.2.176,-,2026-10-30 13:04:00,2026-10-30 13:20:48,11,11,192.0.2.176 tried 11 different accounts inside 30 minutes
+A-0016,BRUTE_FORCE,MEDIUM,203.0.113.112,-,2026-11-02 22:47:00,2026-11-02 22:49:14,14,2,"14 failed logins from 203.0.113.112, with 14 inside 10 minutes"
+A-0017,BRUTE_FORCE,MEDIUM,192.0.2.5,-,2026-11-05 12:12:00,2026-11-05 12:20:55,60,4,"60 failed logins from 192.0.2.5, with 60 inside 10 minutes"
+A-0018,BRUTE_FORCE,MEDIUM,192.0.2.242,-,2026-11-06 05:58:00,2026-11-06 06:03:50,40,4,"40 failed logins from 192.0.2.242, with 40 inside 10 minutes"
+A-0019,OFF_HOURS_LOGIN,LOW,10.10.6.119,kamau,2026-11-07 21:27:00,2026-11-07 21:27:00,1,1,"kamau signed in on jump01 at 21:27, outside 06:00 to 20:00"
+A-0020,PASSWORD_SPRAY,MEDIUM,198.51.100.27,-,2026-11-09 13:38:00,2026-11-09 13:56:10,11,11,198.51.100.27 tried 11 different accounts inside 30 minutes
+A-0021,PASSWORD_SPRAY,MEDIUM,192.0.2.69,-,2026-11-10 13:32:00,2026-11-10 13:53:46,11,11,192.0.2.69 tried 11 different accounts inside 30 minutes
+A-0022,BRUTE_FORCE,MEDIUM,203.0.113.24,-,2026-11-17 03:37:00,2026-11-17 03:44:49,49,4,"49 failed logins from 203.0.113.24, with 49 inside 10 minutes"
+A-0023,OFF_HOURS_LOGIN,LOW,10.10.4.113,akinyi,2026-11-19 22:01:00,2026-11-19 22:01:00,1,1,"akinyi signed in on db01 at 22:01, outside 06:00 to 20:00"
+A-0024,OFF_HOURS_LOGIN,LOW,10.10.4.220,akinyi,2026-11-21 21:10:00,2026-11-21 21:10:00,1,1,"akinyi signed in on jump01 at 21:10, outside 06:00 to 20:00"
+A-0025,BRUTE_FORCE,MEDIUM,203.0.113.237,-,2026-11-23 18:14:00,2026-11-23 18:22:22,54,4,"54 failed logins from 203.0.113.237, with 54 inside 10 minutes"
+A-0026,BRUTE_FORCE,MEDIUM,198.51.100.122,-,2026-11-24 11:56:00,2026-11-24 11:59:58,27,4,"27 failed logins from 198.51.100.122, with 27 inside 10 minutes"
+A-0027,OFF_HOURS_LOGIN,LOW,10.10.4.215,akinyi,2026-11-25 05:02:00,2026-11-25 05:02:00,1,1,"akinyi signed in on web02 at 05:02, outside 06:00 to 20:00"
+A-0028,SUCCESS_AFTER_FAILURES,HIGH,192.0.2.82,kamau,2026-11-26 02:17:00,2026-11-26 02:21:25,7,1,kamau signed in from 192.0.2.82 after 6 failed attempts. Confirm with the account owner.
+A-0029,OFF_HOURS_LOGIN,LOW,192.0.2.82,kamau,2026-11-26 02:21:25,2026-11-26 02:21:25,1,1,"kamau signed in on app01 at 02:21:25, outside 06:00 to 20:00"
+A-0030,BRUTE_FORCE,MEDIUM,203.0.113.182,-,2026-11-26 16:44:00,2026-11-26 16:50:51,43,4,"43 failed logins from 203.0.113.182, with 43 inside 10 minutes"
+A-0031,BRUTE_FORCE,MEDIUM,198.51.100.160,-,2026-11-29 10:47:00,2026-11-29 10:54:19,50,4,"50 failed logins from 198.51.100.160, with 50 inside 10 minutes"
+A-0032,BRUTE_FORCE,MEDIUM,203.0.113.138,-,2026-11-30 21:04:00,2026-11-30 21:08:08,27,2,"27 failed logins from 203.0.113.138, with 27 inside 10 minutes"
+A-0033,OFF_HOURS_LOGIN,LOW,10.10.1.137,otieno,2026-11-30 21:08:00,2026-11-30 21:08:00,1,1,"otieno signed in on app01 at 21:08, outside 06:00 to 20:00"
+A-0034,BRUTE_FORCE,MEDIUM,198.51.100.163,-,2026-12-03 14:06:00,2026-12-03 14:15:33,59,4,"59 failed logins from 198.51.100.163, with 59 inside 10 minutes"
+A-0035,BRUTE_FORCE,MEDIUM,192.0.2.68,-,2026-12-06 04:12:00,2026-12-06 04:17:06,32,2,"32 failed logins from 192.0.2.68, with 32 inside 10 minutes"
+A-0036,PASSWORD_SPRAY,MEDIUM,192.0.2.63,-,2026-12-06 09:16:00,2026-12-06 09:35:33,11,11,192.0.2.63 tried 11 different accounts inside 30 minutes
+A-0037,BRUTE_FORCE,MEDIUM,198.51.100.168,-,2026-12-07 23:38:00,2026-12-07 23:44:24,44,4,"44 failed logins from 198.51.100.168, with 44 inside 10 minutes"
+A-0038,BRUTE_FORCE,MEDIUM,198.51.100.236,-,2026-12-08 10:54:00,2026-12-08 10:58:20,30,4,"30 failed logins from 198.51.100.236, with 30 inside 10 minutes"
+A-0039,BRUTE_FORCE,MEDIUM,192.0.2.59,-,2026-12-09 02:40:00,2026-12-09 02:42:47,19,2,"19 failed logins from 192.0.2.59, with 19 inside 10 minutes"
+A-0040,BRUTE_FORCE,MEDIUM,198.51.100.79,-,2026-12-10 01:30:00,2026-12-10 01:36:02,40,2,"40 failed logins from 198.51.100.79, with 40 inside 10 minutes"
+A-0041,BRUTE_FORCE,MEDIUM,192.0.2.158,-,2026-12-11 21:49:00,2026-12-11 21:56:45,51,4,"51 failed logins from 192.0.2.158, with 51 inside 10 minutes"
+A-0042,OFF_HOURS_LOGIN,LOW,10.10.6.39,kamau,2026-12-11 22:22:00,2026-12-11 22:22:00,1,1,"kamau signed in on web01 at 22:22, outside 06:00 to 20:00"
+A-0043,BRUTE_FORCE,MEDIUM,203.0.113.41,-,2026-12-12 02:09:00,2026-12-12 02:13:43,35,2,"35 failed logins from 203.0.113.41, with 35 inside 10 minutes"
+A-0044,BRUTE_FORCE,MEDIUM,198.51.100.156,-,2026-12-14 01:46:00,2026-12-14 01:55:24,68,4,"68 failed logins from 198.51.100.156, with 68 inside 10 minutes"
+A-0045,BRUTE_FORCE,MEDIUM,198.51.100.115,-,2026-12-15 10:39:00,2026-12-15 10:48:23,65,4,"65 failed logins from 198.51.100.115, with 65 inside 10 minutes"
+A-0046,BRUTE_FORCE,MEDIUM,198.51.100.198,-,2026-12-16 07:32:00,2026-12-16 07:36:11,28,2,"28 failed logins from 198.51.100.198, with 28 inside 10 minutes"
+A-0047,BRUTE_FORCE,MEDIUM,198.51.100.171,-,2026-12-17 19:35:00,2026-12-17 19:43:14,55,4,"55 failed logins from 198.51.100.171, with 55 inside 10 minutes"
+A-0048,BRUTE_FORCE,MEDIUM,192.0.2.174,-,2026-12-18 15:45:00,2026-12-18 15:48:41,26,4,"26 failed logins from 192.0.2.174, with 26 inside 10 minutes"
+A-0049,OFF_HOURS_LOGIN,LOW,10.10.4.40,akinyi,2026-12-18 22:17:00,2026-12-18 22:17:00,1,1,"akinyi signed in on db01 at 22:17, outside 06:00 to 20:00"
+A-0050,BRUTE_FORCE,MEDIUM,198.51.100.81,-,2026-12-19 14:36:00,2026-12-19 14:40:04,31,4,"31 failed logins from 198.51.100.81, with 31 inside 10 minutes"
+A-0051,SUCCESS_AFTER_FAILURES,HIGH,203.0.113.188,akinyi,2026-12-19 22:35:00,2026-12-19 22:40:41,8,1,akinyi signed in from 203.0.113.188 after 7 failed attempts. Confirm with the account owner.
+A-0052,OFF_HOURS_LOGIN,LOW,203.0.113.188,akinyi,2026-12-19 22:40:41,2026-12-19 22:40:41,1,1,"akinyi signed in on jump01 at 22:40:41, outside 06:00 to 20:00"
+A-0053,BRUTE_FORCE,MEDIUM,203.0.113.140,-,2026-12-20 08:44:00,2026-12-20 08:53:13,67,4,"67 failed logins from 203.0.113.140, with 67 inside 10 minutes"
+A-0054,BRUTE_FORCE,MEDIUM,203.0.113.70,-,2026-12-23 20:40:00,2026-12-23 20:46:58,46,4,"46 failed logins from 203.0.113.70, with 46 inside 10 minutes"
+A-0055,BRUTE_FORCE,MEDIUM,203.0.113.52,-,2026-12-24 02:59:00,2026-12-24 03:04:26,37,2,"37 failed logins from 203.0.113.52, with 37 inside 10 minutes"
+A-0056,PASSWORD_SPRAY,MEDIUM,192.0.2.144,-,2026-12-24 09:54:00,2026-12-24 10:10:39,11,11,192.0.2.144 tried 11 different accounts inside 30 minutes
+A-0057,PASSWORD_SPRAY,MEDIUM,203.0.113.32,-,2026-12-27 12:42:00,2026-12-27 12:57:36,11,11,203.0.113.32 tried 11 different accounts inside 30 minutes

@@ -1,0 +1,13 @@
+{
+  "name": "Security Ops",
+  "dataColors": ["#2A6FBF", "#E0483A", "#F2A93B", "#4C5864", "#73ABEA", "#3A9E8F", "#8E6C8A", "#B8C2CC"],
+  "background": "#FFFFFF",
+  "foreground": "#101418",
+  "tableAccent": "#2A6FBF",
+  "good": "#3A9E8F",
+  "neutral": "#F2A93B",
+  "bad": "#E0483A",
+  "maximum": "#E0483A",
+  "center": "#F2A93B",
+  "minimum": "#FFFFFF"
+}

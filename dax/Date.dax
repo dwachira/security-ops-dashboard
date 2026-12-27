@@ -1,0 +1,14 @@
+// Calculated table. Modeling > New table, paste, then Table tools > Mark as date table on 'Date'[Date].
+Date =
+VAR FirstDay = MIN ( Events[date] )
+VAR LastDay = MAX ( Events[date] )
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( FirstDay, LastDay ),
+        "Month", FORMAT ( [Date], "mmm yyyy" ),
+        "Month number", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+        "Week start", [Date] - WEEKDAY ( [Date], 2 ) + 1,
+        "Weekday", FORMAT ( [Date], "ddd" ),
+        "Weekday number", WEEKDAY ( [Date], 2 ),
+        "Is weekend", WEEKDAY ( [Date], 2 ) > 5
+    )

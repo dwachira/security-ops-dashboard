@@ -1,0 +1,10 @@
+host,site,os,role,criticality
+web01,Nairobi HQ,Linux,Public web server,High
+web02,Nairobi HQ,Linux,Public web server,High
+app01,Nairobi HQ,Linux,Line of business application,High
+db01,Nairobi HQ,Linux,Database server,Critical
+files01,Mombasa office,Linux,File server,Medium
+jump01,Cloud,Linux,Administrator jump host,Critical
+DC01,Nairobi HQ,Windows,Domain controller,Critical
+DC02,Kisumu office,Windows,Domain controller,Critical
+FS01,Kisumu office,Windows,File server,Medium

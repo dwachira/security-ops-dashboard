@@ -1,0 +1,97 @@
+// Measures. Create an empty table named _Measures (Home > Enter data > Load),
+// then add each block below with Modeling > New measure.
+
+// ---------- Sign-in activity ----------
+
+Sign-in attempts = COUNTROWS ( Events )
+
+Failed sign-ins =
+CALCULATE ( [Sign-in attempts], Events[outcome] = "FAILURE" )
+
+Successful sign-ins =
+CALCULATE ( [Sign-in attempts], Events[outcome] = "SUCCESS" )
+
+Failure rate =
+DIVIDE ( [Failed sign-ins], [Sign-in attempts] )
+// Format as percentage, one decimal place.
+
+External failed sign-ins =
+CALCULATE ( [Failed sign-ins], Events[network_zone] = "External" )
+
+Distinct attacking IPs =
+CALCULATE (
+    DISTINCTCOUNT ( Events[source_ip] ),
+    Events[outcome] = "FAILURE",
+    Events[network_zone] = "External"
+)
+
+Accounts targeted =
+CALCULATE ( DISTINCTCOUNT ( Events[user] ), Events[outcome] = "FAILURE" )
+
+Failed sign-ins 7-day average =
+AVERAGEX (
+    DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -7, DAY ),
+    [Failed sign-ins]
+)
+
+Failed sign-ins change vs previous 7 days =
+VAR LastDay = MAX ( 'Date'[Date] )
+VAR ThisWeek = CALCULATE ( [Failed sign-ins], DATESINPERIOD ( 'Date'[Date], LastDay, -7, DAY ) )
+VAR LastWeek = CALCULATE ( [Failed sign-ins], DATESINPERIOD ( 'Date'[Date], LastDay - 7, -7, DAY ) )
+RETURN
+    DIVIDE ( ThisWeek - LastWeek, LastWeek )
+// Format as percentage. Use it as the trend line on the Failed sign-ins card.
+
+Off-hours share of successful sign-ins =
+DIVIDE (
+    CALCULATE ( [Successful sign-ins], Events[is_business_hours] = FALSE () ),
+    [Successful sign-ins]
+)
+
+// ---------- Alerts ----------
+
+Alerts = COUNTROWS ( Alerts )
+
+High alerts =
+CALCULATE ( [Alerts], Alerts[severity] = "HIGH" )
+
+Medium alerts =
+CALCULATE ( [Alerts], Alerts[severity] = "MEDIUM" )
+
+Low alerts =
+CALCULATE ( [Alerts], Alerts[severity] = "LOW" )
+
+Severity colour =
+SWITCH (
+    SELECTEDVALUE ( Alerts[severity] ),
+    "HIGH", "#E0483A",
+    "MEDIUM", "#F2A93B",
+    "LOW", "#8A96A3"
+)
+// Use with Conditional formatting > Field value on the severity column.
+
+// ---------- Incident response ----------
+
+Incidents = COUNTROWS ( Incidents )
+
+Open incidents =
+CALCULATE ( [Incidents], Incidents[status] = "Open" )
+
+Mean time to acknowledge (minutes) =
+AVERAGEX (
+    Incidents,
+    DATEDIFF ( RELATED ( Alerts[last_seen] ), Incidents[opened], MINUTE )
+)
+
+Mean time to close (hours) =
+AVERAGEX (
+    FILTER ( Incidents, NOT ISBLANK ( Incidents[closed] ) ),
+    Incidents[hours_to_close]
+)
+
+// ---------- Labels ----------
+
+Report title =
+"Sign-in security, "
+    & FORMAT ( MIN ( 'Date'[Date] ), "d mmm" ) & " to "
+    & FORMAT ( MAX ( 'Date'[Date] ), "d mmm yyyy" )

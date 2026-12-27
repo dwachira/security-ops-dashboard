@@ -1,0 +1,44 @@
+incident_id,alert_id,opened,closed,status,owner,resolution
+INC-0001,A-0002,2026-10-09 19:19:28,2026-10-10 23:47:11,Closed,Security team,Source blocked and accounts checked
+INC-0002,A-0003,2026-10-09 23:28:33,2026-10-11 00:12:12,Closed,Service desk,Source blocked at firewall
+INC-0003,A-0005,2026-10-12 07:24:52,2026-10-13 10:45:02,Closed,Service desk,Source blocked at firewall
+INC-0004,A-0007,2026-10-16 19:16:24,2026-10-17 08:06:33,Closed,Security team,Source blocked at firewall
+INC-0005,A-0008,2026-10-19 23:50:25,2026-10-20 02:05:02,Closed,Security team,Source blocked at firewall
+INC-0006,A-0009,2026-10-23 18:33:51,2026-10-24 13:40:03,Closed,Security team,Source blocked and accounts checked
+INC-0007,A-0010,2026-10-25 06:06:44,2026-10-25 08:04:30,Closed,Security team,Source blocked at firewall
+INC-0008,A-0012,2026-10-28 02:57:41,2026-10-28 12:00:17,Closed,Service desk,Source blocked at firewall
+INC-0009,A-0013,2026-10-29 23:53:16,2026-10-30 06:14:25,Closed,Security team,"Account disabled, password reset and session revoked"
+INC-0010,A-0015,2026-10-30 14:57:48,2026-10-30 20:47:41,Closed,Security team,Source blocked and accounts checked
+INC-0011,A-0016,2026-11-03 00:20:14,2026-11-03 11:49:22,Closed,Service desk,Source blocked at firewall
+INC-0012,A-0017,2026-11-05 12:38:55,2026-11-06 07:24:33,Closed,Service desk,Source blocked at firewall
+INC-0013,A-0018,2026-11-06 07:21:50,2026-11-07 06:47:31,Closed,Security team,Source blocked at firewall
+INC-0014,A-0020,2026-11-09 15:04:10,2026-11-10 02:14:10,Closed,Security team,Source blocked and accounts checked
+INC-0015,A-0021,2026-11-10 14:26:46,2026-11-11 11:33:59,Closed,Security team,Source blocked and accounts checked
+INC-0016,A-0022,2026-11-17 05:07:49,2026-11-17 21:07:24,Closed,Security team,Already blocked by fail2ban
+INC-0017,A-0025,2026-11-23 20:05:22,2026-11-24 05:05:00,Closed,Security team,False positive
+INC-0018,A-0026,2026-11-24 12:24:58,2026-11-24 17:46:56,Closed,Security team,Source blocked at firewall
+INC-0019,A-0028,2026-11-26 02:40:25,2026-11-26 07:45:28,Closed,Security team,"User confirmed sign-in, MFA enforced"
+INC-0020,A-0030,2026-11-26 17:09:51,2026-11-27 03:41:51,Closed,Security team,Source blocked at firewall
+INC-0021,A-0031,2026-11-29 12:07:19,2026-11-29 14:39:01,Closed,Security team,Source blocked at firewall
+INC-0022,A-0032,2026-11-30 21:52:08,2026-12-01 18:55:53,Closed,Security team,Source blocked at firewall
+INC-0023,A-0034,2026-12-03 15:58:33,2026-12-04 11:33:58,Closed,Security team,False positive
+INC-0024,A-0035,2026-12-06 06:12:06,2026-12-06 15:05:50,Closed,Security team,Source blocked at firewall
+INC-0025,A-0036,2026-12-06 11:10:33,2026-12-06 21:54:44,Closed,Security team,Accounts locked and reset
+INC-0026,A-0037,2026-12-08 00:39:24,2026-12-08 19:10:43,Closed,Service desk,Source blocked at firewall
+INC-0027,A-0038,2026-12-08 11:35:20,2026-12-08 15:54:15,Closed,Security team,Source blocked at firewall
+INC-0028,A-0039,2026-12-09 03:42:47,2026-12-09 06:35:24,Closed,Security team,Source blocked at firewall
+INC-0029,A-0040,2026-12-10 02:56:02,2026-12-11 05:29:37,Closed,Security team,Already blocked by fail2ban
+INC-0030,A-0041,2026-12-11 23:56:45,2026-12-12 21:17:04,Closed,Security team,False positive
+INC-0031,A-0043,2026-12-12 03:50:43,2026-12-13 08:35:54,Closed,Security team,Source blocked at firewall
+INC-0032,A-0044,2026-12-14 02:27:24,2026-12-14 09:47:57,Closed,Service desk,Source blocked at firewall
+INC-0033,A-0045,2026-12-15 12:00:23,2026-12-15 20:15:26,Closed,Service desk,Source blocked at firewall
+INC-0034,A-0046,2026-12-16 08:39:11,2026-12-17 03:08:33,Closed,Security team,Source blocked at firewall
+INC-0035,A-0047,2026-12-17 20:09:14,2026-12-18 10:07:29,Closed,Service desk,Already blocked by fail2ban
+INC-0036,A-0048,2026-12-18 17:25:41,2026-12-19 05:40:15,Closed,Security team,Source blocked at firewall
+INC-0037,A-0050,2026-12-19 15:51:04,2026-12-19 18:11:14,Closed,Security team,Source blocked at firewall
+INC-0038,A-0051,2026-12-19 22:50:41,2026-12-20 04:05:24,Closed,Security team,"Account disabled, password reset and session revoked"
+INC-0039,A-0053,2026-12-20 10:19:13,2026-12-20 13:50:25,Closed,Service desk,Source blocked at firewall
+INC-0040,A-0054,2026-12-23 22:04:58,2026-12-25 02:34:36,Closed,Service desk,Source blocked at firewall
+INC-0041,A-0055,2026-12-24 03:23:26,,Open,Service desk,
+INC-0042,A-0056,2026-12-24 11:38:39,,Open,Security team,
+INC-0043,A-0057,2026-12-27 13:55:36,,Open,Security team,
